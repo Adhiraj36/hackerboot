@@ -1,0 +1,7 @@
+# build output
+out/
+*.o
+# libraries copied from YOUR phone by tools/pull_libs.sh (device-specific, never commit)
+device_libs/
+# macOS
+.DS_Store

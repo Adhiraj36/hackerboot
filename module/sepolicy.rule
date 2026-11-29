@@ -1,0 +1,5 @@
+# hackerboot: KernelSU serves module files from /data, which is mounted nosuid.
+# On a nosuid mount SELinux only lets init switch the boot animation into its
+# own "bootanim" domain if this permission exists. This is the only rule needed;
+# it is loaded into memory by KernelSU at each boot and is never written to disk.
+allow init bootanim process2 nosuid_transition
