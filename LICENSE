@@ -19,14 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
----------------------------------------------------------------------------
-Third-party material
-
-* third_party/spleen/: Spleen bitmap font, Copyright (c) 2018-2026 Frederic
-  Cambus, BSD 2-Clause License (see third_party/spleen/LICENSE). Embedded in
-  the program as src/engine/font_data.inc.
-* src/android/gui_abi.h declares function signatures that mirror the Android
-  Open Source Project / crDroid frameworks/native headers (Apache License 2.0).
-  No AOSP source code is copied; only names and parameter types are restated
-  so the compiler produces matching symbol names.

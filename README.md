@@ -165,4 +165,4 @@ On a Redmi 8 / crDroid 9.24 / KernelSU Next v1.0.5:
 Reports from other devices are welcome. Please open an issue with your phone, ROM, root manager, and the output of `adb logcat -d -s hackerboot`.
 
 ## License
-MIT. See [LICENSE](LICENSE). Font: Spleen © Frederic Cambus, BSD-2-Clause. Not affiliated with crDroid, LineageOS, KernelSU, KernelSU Next or Magisk. Use at your own risk: modifying a rooted phone always carries some risk.
+MIT. See [LICENSE](LICENSE) and [NOTICE](NOTICE) (Spleen font © Frederic Cambus, BSD-2-Clause; private-API declarations mirror Apache-2.0 AOSP headers). Not affiliated with crDroid, LineageOS, KernelSU, KernelSU Next or Magisk. Use at your own risk: modifying a rooted phone always carries some risk.
